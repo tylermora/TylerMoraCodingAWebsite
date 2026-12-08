@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body>
+    <div class="topnav" id="myTopnav">
+        <a href="index.html">About</a>
+        <a href="work.html" class="active">Work</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="experiments.html">Experiments</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+    <div class="media-row" style="margin-top: 30px; font-weight: bolder; justify-content:space-around;">
+        <h2>Motion Graphics and Animation</h2>
+    </div>
+
+        <!-- Animation Section -->
+
+    <div class="media-row">
+        <video autoplay muted loop>
+            <source src="images/Logo Assignment.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+
+        <video controls>
+            <source src="images/Music Video Final.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+
+        <video controls>
+            <source src="images/KineticType.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="media-row" style="margin-top: -15px; justify-content:space-around;">
+        <cite>Animated Logo (Adobe After Effects)</cite>
+        <cite>Music Video 0:27–0:51 (Adobe After Effects)</cite>
+        <cite>Kinetic Type Clip (Adobe After Effects)</cite>
+    </div>
+
+    <div class="media-row">
+        <video controls>
+            <source src="images/Mora Tale.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+
+        <video controls>
+            <source src="images/Mora Pets.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="media-row" style="margin-top: -15px; justify-content:space-around;">
+        <cite>"Fairy Tale" Animation (Unfinished, Adobe Animate)</cite>
+        <cite>"People And Their Pets" Animation (Adobe Animate)</cite>
+    </div>
+    <div class="media-row" style="margin-top: 30px; font-weight: bolder; justify-content:space-around;">
+
+        <!-- Illustration Section -->
+
+        <h2>Illustration</h2>
+    </div>
+    <div class="media-row">
+        <img src="images/animation.webp" alt='"Character Snowboarding", Animation Test, 4 Frames' onclick="openLightbox(this)">
+        <img src="images/Kindling poster2.webp" alt='"Cardinal School Club Poster #1"' onclick="openLightbox(this)">
+        <img src="images/Kindling poster1.webp" alt='"Cardinal School Club Poster #2"' onclick="openLightbox(this)">
+    </div>
+    <div class="media-row" style="margin-top: -15px; justify-content:space-around;">
+        <cite>Character Animation Test, 4 Frames (Adobe Animate)</cite>
+        <cite>School Poster Illustration 1 (Adobe Illustrator)</cite>
+        <cite>School Poster Illustration 2 (Adobe Illustrator)</cite>
+    </div>
+    <div class="media-row">
+        <img src="images/Character Design - Snowboarders.webp" alt='"Snowboarder Character Designs"'
+            onclick="openLightbox(this)">
+        <img src="images/iic.webp" alt='"Story Concept Art"' onclick="openLightbox(this)">
+    </div>
+    <div class="media-row" style="margin-top: -15px; justify-content:space-around;">
+        <cite>Snowboarder Character Designs (Clip Studio Paint)</cite>
+        <cite>Character/Mood Concept (Clip Studio Paint)</cite>
+    </div>
+
+    <div class="media-row">
+        <img src="images/Xtreme!!lineup.webp" alt='"Character Lineup"' onclick="openLightbox(this)">
+    </div>
+    <div class="media-row" style="margin-top: -15px; padding-bottom: 8%; justify-content:space-around;">
+        <cite>Snowboarders Character Lineup</cite>
+    </div>
+
+        <!-- Image Overlay (Lightbox) On Click -->
+
+    <dialog id="lightbox" onclick="this.close()">
+        <img id="lightbox-img" src="" alt="Enlarged view">
+        <p id="lightbox-caption"></p>
+    </dialog>
+
+    <script>
+        function openLightbox(clickedImg) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+
+            lightboxImg.src = clickedImg.src;
+            lightboxImg.alt = clickedImg.alt;
+            lightboxCaption.textContent = clickedImg.alt;
+
+            lightbox.showModal();
+        }
+    </script>
+
+</body>
+
+</html>

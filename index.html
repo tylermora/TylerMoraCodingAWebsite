@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body>
+  <div class="topnav" id="myTopnav">
+    <a href="index.html" class="active">About</a>
+    <a href="work.html">Work</a>
+    <a href="toolkit.html">Toolkit</a>
+    <a href="experiments.html">Experiments</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+  <div class="video-section">
+    <video id="backgroundVideo" autoplay muted loop>
+      <source src="images/Music Video Final.webm" type="video/webm">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-text" style="font-size: 25px;">
+      <h1>My Portfolio Website</h1>
+    </div>
+  </div>
+
+  <section>
+    <nav>
+
+      <p>Contact:</p>
+      <p>Tyler Mora</p>
+      <p>Email: <a href="mailto:tdmora@noctrl.edu">tdmora@noctrl.edu</a></p>
+
+    </nav>
+
+    <article>
+      <div style="margin-left: 5%; margin-bottom: 5%;">
+        <h1>Illustrator, Animator, Character Designer</h1>
+        <p>Hello. You've reached the portfolio website of Tyler Mora, a Design major minoring in Animation at North
+          Central College. Over the years I have honed my skills into something I'm proud of, utilizing many different
+          design softwares to build up an extensive library of skills for creative production.</p>
+        <p>I still have a long way to go, but I'm excited for people to enjoy my work and appreciate my personal style
+          when I share it with the world.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <footer class="foot">
+    <p style="font-family:'Times New Roman', Times, serif; width: 50%">This website was created by Tyler Mora as a
+      student project for ARTD 245: Web Design at North Central College in Naperville, IL, in 2026. All original
+      graphics were created using Photoshop, Illustrator, or <del>Procreate</del> Clip Studio Paint, and the site was
+      hand-coded using HTML and CSS in <del>Dreamweaver</del> Visual Studio Code <strong>WITH HEAVY ASSISTANCE FROM <a
+          href="https://www.w3schools.com/htmlcss/default.asp">W3SCHOOLS.COM</a></strong>. Text content and design
+      theory are adapted from Flux Academy, Tilda Education, and Dribbble articles.</p>
+  </footer>
+  </div>
+
+  <script>
+    const videos = [
+      "images/Music Video Final.webm",
+      "images/Logo Assignment.webm",
+      "images/Snowboarding Animation.webm",
+      "images/Mora Pets.webm"
+    ];
+
+    let currentVideo = 0;
+    const videoElement = document.getElementById("backgroundVideo");
+
+    // Switch videos every 5 seconds
+    setInterval(() => {
+      currentVideo = (currentVideo + 1) % videos.length;
+
+      videoElement.src = videos[currentVideo];
+      videoElement.load();
+      videoElement.play().catch(error => {
+        console.log("Video playback error:", error);
+      });
+
+    }, 5000);
+  </script>
+</body>
+
+</html>

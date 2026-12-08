@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiments</title>
+
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour:BLED,SCAN@30,-40&display=swap" rel="stylesheet">
+
+    <style>
+        .experiment-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
+        }
+
+        .experiment-box {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .experiment-box h2 {
+            color: #188277;
+            font-size: 22px;
+        }
+
+        .experiment-box p {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .experiment-box button {
+            background-color: #40C091;
+            border: none;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: normal;
+        }
+
+        .experiment-box button:hover {
+            background-color: #398065;
+            text-shadow: 0px 0px 6px #FFFFFF, 0px 0px 15px #FFFFFF;
+        }
+
+        #greeting {
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 0px 0px 3px black, 0px 0px 3px black, 0px 0px 3px black;
+        }
+
+        #counter {
+            font-size: 30px;
+            font-weight: bold;
+            color: #f03d29;
+        }
+
+        body {
+            transition: background-color 0.5s ease;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="topnav" id="myTopnav">
+        <a href="index.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="toolkit.html">Toolkit</a>
+        <a href="experiments.html" class="active">Experiments</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <header>
+        <h1>JavaScript Experiments</h1>
+        <p>Simple interactions and experiments with JavaScript</p>
+    </header>
+
+
+    <main class="experiment-content">
+        <div class="experiment-box">
+
+            <h2>01. Random Background Color</h2>
+
+            <p>
+                Click the button to change the background color
+                of the page!
+            </p>
+
+            <button onclick="changeBackground()">
+                Change Background
+            </button>
+
+            <button onclick="resetBackground()">
+                Reset Background
+            </button>
+
+        </div>
+
+        <div class="experiment-box">
+
+            <h2>02. Hello World!</h2>
+
+            <p>
+                Click the button to make text appear.
+            </p>
+
+            <button onclick="sayHello()">
+                Hello World!
+            </button>
+
+            <p id="greeting"></p>
+
+        </div>
+
+        <div class="experiment-box">
+
+            <h2>03. Click Counter</h2>
+
+            <p>
+                Keep clicking. Nothing will happen, but you can share your score with your friends.
+            </p>
+
+            <p id="counter">0</p>
+
+            <button onclick="increaseCounter()">
+                Click!
+            </button>
+
+            <button onclick="resetCounter()">
+                Reset Counter
+            </button>
+
+        </div>
+
+    </main>
+
+    <script>
+
+        // Experiment 1: Random Background Color
+
+        function changeBackground() {
+            let randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+
+            document.body.style.backgroundColor = randomColor;
+        }
+
+        function resetBackground() {
+            document.body.style.backgroundColor = "whitesmoke";
+        }
+
+        // Experiment 2: Hello World button
+
+        function sayHello() {
+            document.getElementById("greeting").innerHTML =
+                "Hello World! Thanks for visiting my experiments page! I'm still learning!";
+        }
+
+
+        // Experiment 3: Click Counter
+
+        let count = 0;
+
+        function increaseCounter() {
+            count++;
+
+            document.getElementById("counter").innerHTML = count;
+        }
+
+        function resetCounter() {
+            count = 0;
+
+            document.getElementById("counter").innerHTML = count;
+        }
+
+    </script>
+
+</body>
+
+</html>
